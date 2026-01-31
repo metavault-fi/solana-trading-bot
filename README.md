@@ -48,7 +48,7 @@ One bot, two venues, three execution paths.
 ### Install
 
 ```bash
-git clone https://github.com/ryan-script/solana-trading-bot.git
+git clone https://github.com/gerald0x3/solana-trading-bot.git
 cd solana-trading-bot
 npm install
 cp .env.copy .env
