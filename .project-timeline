@@ -160,3 +160,4 @@
 [develop] Wire env-based config for API keys
 [develop] Normalize decimal precision on prices
 [develop] Align fee model with exchange tiers
+[feature/risk-and-circuit-breakers] Add circuit-breaker hook for halt signal
