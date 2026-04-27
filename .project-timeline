@@ -161,3 +161,4 @@
 [develop] Normalize decimal precision on prices
 [develop] Align fee model with exchange tiers
 [feature/risk-and-circuit-breakers] Add circuit-breaker hook for halt signal
+[feature/risk-and-circuit-breakers] Tighten REST client retry policy
