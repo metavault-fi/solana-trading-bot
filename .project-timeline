@@ -153,3 +153,4 @@
 [feature/risk-and-circuit-breakers] Wire env-based config for API keys
 [feature/copytrade-hooks] Normalize decimal precision on prices
 [develop] Add integration test for order placement
+[develop] Checkpoint: stabilize CI smoke test
