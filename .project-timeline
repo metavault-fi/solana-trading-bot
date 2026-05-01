@@ -164,3 +164,4 @@
 [feature/risk-and-circuit-breakers] Tighten REST client retry policy
 [feature/risk-and-circuit-breakers] Checkpoint: stabilize CI smoke test
 [feature/risk-and-circuit-breakers] Debounce follower wallet updates
+[feature/risk-and-circuit-breakers] Refine spread calculation for crossed books
