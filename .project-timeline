@@ -155,3 +155,4 @@
 [develop] Add integration test for order placement
 [develop] Checkpoint: stabilize CI smoke test
 [develop] Guard against duplicate order ids
+[develop] Improve logging around quote failures
