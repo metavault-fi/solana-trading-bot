@@ -156,3 +156,4 @@
 [develop] Checkpoint: stabilize CI smoke test
 [develop] Guard against duplicate order ids
 [develop] Improve logging around quote failures
+[develop] Fix edge case when liquidity drops mid-flight
