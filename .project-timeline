@@ -169,3 +169,4 @@
 [feature/risk-and-circuit-breakers] Normalize decimal precision on prices
 [feature/copytrade-hooks] Debounce follower wallet updates
 [feature/copytrade-hooks] Align fee model with exchange tiers
+[feature/copytrade-hooks] Refine spread calculation for crossed books
