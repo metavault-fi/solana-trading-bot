@@ -159,3 +159,4 @@
 [develop] Fix edge case when liquidity drops mid-flight
 [develop] Wire env-based config for API keys
 [develop] Normalize decimal precision on prices
+[develop] Align fee model with exchange tiers
