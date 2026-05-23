@@ -152,3 +152,11 @@
 [feature/risk-and-circuit-breakers] Align fee model with exchange tiers
 [feature/risk-and-circuit-breakers] Wire env-based config for API keys
 [feature/copytrade-hooks] Normalize decimal precision on prices
+[develop] Add integration test for order placement
+[develop] Checkpoint: stabilize CI smoke test
+[develop] Guard against duplicate order ids
+[develop] Improve logging around quote failures
+[develop] Fix edge case when liquidity drops mid-flight
+[develop] Wire env-based config for API keys
+[develop] Normalize decimal precision on prices
+[develop] Align fee model with exchange tiers
